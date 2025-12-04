@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cubango News´s – Notícias Locais</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body{margin:0;font-family:Arial,sans-serif;background:#f4f4f4;color:#222}
+    header{background:#003366;color:white;padding:18px;display:flex;justify-content:space-between;align-items:center}
+    .logo{font-size:26px;font-weight:bold;position:relative;padding-right:26px}
+    .logo img{width:18px;position:absolute;top:-6px;right:0}
+    nav a{color:white;margin:0 10px;text-decoration:none;font-weight:bold}
+
+    .container{max-width:1100px;margin:25px auto;background:white;padding:25px;border-radius:10px}
+    h1{color:#003366}
+
+    .noticia{display:flex;gap:18px;margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #eee}
+    .noticia img{width:200px;height:120px;object-fit:cover;border-radius:8px}
+    .noticia h3{margin:0 0 8px 0}
+
+    footer{background:#003366;color:white;text-align:center;padding:18px;margin-top:40px}
+
+    @media(max-width:800px){
+      .noticia{flex-direction:column}
+      .noticia img{width:100%;height:auto}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Cubango News´s
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Mapa_de_Angola.svg">
+  </div>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="locais.html">Locais</a>
+    <a href="nacionais.html">Nacionais</a>
+    <a href="internacionais.html">Internacionais</a>
+    <a href="contato.html">Contacto</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h1>Notícias Locais – Província do Cubango</h1>
+  <p>Acompanhe aqui os principais acontecimentos da nova província do Cubango, com foco no desenvolvimento, educação, saúde e vida comunitária.</p>
+
+  <div class="noticia">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Angola_Countryside.jpg">
+    <div>
+      <h3>Obras de Reabilitação de Estradas Avançam no Interior</h3>
+      <p>As autoridades locais deram início à reabilitação de várias vias secundárias que ligam comunas e aldeias, facilitando o acesso ao comércio, escolas e hospitais.</p>
+    </div>
+  </div>
+
+  <div class="noticia">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Agriculture_in_Africa.jpg">
+    <div>
+      <h3>Jovens Agricultores Recebem Apoio Técnico</h3>
+      <p>Programas de formação agrícola estão a beneficiar dezenas de jovens da província, com foco na produção sustentável e aumento da renda familiar.</p>
+    </div>
+  </div>
+
+  <div class="noticia">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/School_in_Angola_2010.jpg">
+    <div>
+      <h3>Novas Escolas do Ensino Primário São Inauguradas</h3>
+      <p>Duas novas escolas foram entregues às comunidades, contribuindo para a redução da taxa de crianças fora do sistema de ensino.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>Cubango News´s © 2025 – Notícias Locais da Província do Cubango</p>
+</footer>
+
+</body>
+</html>
